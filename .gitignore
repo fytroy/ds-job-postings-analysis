@@ -1,0 +1,22 @@
+# Raw and processed datasets (too large for GitHub)
+data/
+*.csv
+*.zip
+*.parquet
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
